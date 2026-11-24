@@ -4,6 +4,15 @@ title: "News"
 
 ## Latest Updates
 
+### Dr. Martin Ma Appointed to SIT Internal Allocation Committee for NSCC Tier 2 Resources
+<div style="margin-left: 24px;">
+
+<p><strong>Date:</strong> November 2026</p>
+
+<p>Dr. Martin Ma has been appointed as a member of the <strong>SIT Internal Allocation Committee for National Supercomputing Centre (NSCC) Tier 2 Resources</strong>, serving an initial term from January to December 2027. The Committee oversees the allocation of SIT's high-performance computing resources, evaluates resource requests from principal investigators and research teams, and supports the effective utilization of computational resources across the university.</p>
+
+</div>
+
 ### AI in Food Science and Nutrition Article Published in Food Australia
 <div style="margin-left: 24px;">
 
