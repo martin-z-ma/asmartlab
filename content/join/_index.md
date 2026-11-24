@@ -4,6 +4,10 @@ title: "Join Us"
 
 We welcome motivated students, researchers, and collaborators interested in AI-enabled engineering, optimization under uncertainty, low-carbon infrastructure, and subsurface energy systems.
 
+**Prospective PhD and Master's Students:** Please note that we currently offer industry-based PhD and Master's programmes rather than traditional postgraduate research programmes. Applicants are required to be employed by a Singapore-based company and conduct their research in collaboration with their employer.
+
+We also welcome inquiries from prospective research staff, visiting researchers, and academic and industry collaborators who share our research interests.
+
 ## Current Openings
 
 ### Research Engineer — Carbon Capture, Utilisation and Storage (CCUS)
