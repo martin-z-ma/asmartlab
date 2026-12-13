@@ -31,14 +31,14 @@ Principal Investigator, A-SMART Lab
 Research Fellow<br>
 Singapore Institute of Technology<br>
 <em>AI-assisted integrated verification and tracing for rebar delivery</em><br>
-<strong>Period:</strong> 2026–Present
+<strong>Period:</strong> 2026/09–Present
 </p>
 
 </div>
 
 <br>
 
-**Mr. David Ho Ze Ern**
+**David Ho Ze Ern**
 
 <div style="margin-left: 24px;">
 
@@ -46,7 +46,22 @@ Singapore Institute of Technology<br>
 Research Engineer<br>
 Singapore Institute of Technology<br>
 <em>AI-assisted integrated verification and tracing for rebar delivery</em><br>
-<strong>Period:</strong> 2026–Present
+<strong>Period:</strong> 2026/07–Present
+</p>
+
+</div>
+
+<br>
+
+**Shulamite Gallema Cereno**
+
+<div style="margin-left: 24px;">
+
+<p>
+Research Engineer<br>
+Singapore Institute of Technology<br>
+<em>CO2 transport design and modeling</em><br>
+<strong>Period:</strong> 2026/12–Present
 </p>
 
 </div>
@@ -55,7 +70,7 @@ Singapore Institute of Technology<br>
 
 ## Graduate Researchers
 
-**Mr. Evans Owusu**
+**Evans Owusu**
 
 <div style="margin-left: 24px;">
 
